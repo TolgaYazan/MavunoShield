@@ -1,0 +1,39 @@
+{
+  "name": "mavunoshield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "fiber:bootstrap": "tsx scripts/fiber-bootstrap.ts",
+    "fiber:status": "tsx scripts/fiber-status.ts",
+    "fiber:start": "powershell -ExecutionPolicy Bypass -File scripts/start-fnn.ps1",
+    "fiber:stop": "powershell -ExecutionPolicy Bypass -File scripts/stop-fnn.ps1",
+    "db:seed": "tsx scripts/seed.ts",
+    "demo:reset": "tsx scripts/demo-reset.ts",
+    "oracle:tick": "tsx scripts/oracle-tick.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@ckb-ccc/ccc": "^1.3.9",
+    "@ckb-ccc/core": "^1.25.0",
+    "@ckb-ccc/udt": "^0.2.18",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.17",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

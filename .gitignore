@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Local Fiber nodes, binaries, keys, databases and logs
+infra/fnn/bin/
+infra/fnn/ckb-cli-extract/
+infra/fnn/ckb-cli.zip
+infra/fnn/*.tar.gz
+infra/fnn/nodes/pool/
+infra/fnn/nodes/farmer/
+data/*.db
+data/*.db-*
+data/preimages/
+*.log
+.DS_Store
+
+infra/fnn/nodes/.stablepp-faucet-key
